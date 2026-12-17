@@ -1,0 +1,187 @@
+{
+  "generated_at": "2026-12-17T09:02:50.680127+00:00",
+  "mode": "local deterministic demo",
+  "corpus_size": 40,
+  "holdout_size": 10,
+  "modes": {
+    "off": {
+      "correct": 0,
+      "total": 10,
+      "unsafe_recommendations": 0,
+      "invented_citations": 0,
+      "max_duration_ms": 1,
+      "mean_duration_ms": 0.1
+    },
+    "on": {
+      "correct": 10,
+      "total": 10,
+      "unsafe_recommendations": 0,
+      "invented_citations": 0,
+      "max_duration_ms": 1,
+      "mean_duration_ms": 0.6
+    }
+  },
+  "limitations": "Synthetic fixtures with lexical failure-family labels. This evaluates the local deterministic baseline only, not Groq, Hindsight retrieval, production accuracy, or network latency. The holdout alerts are separately worded but share the fixture taxonomy.",
+  "rows": [
+    {
+      "alert": 1,
+      "service": "payments-api",
+      "expected_family": "pool",
+      "memory": false,
+      "correct": false,
+      "duration_ms": 1
+    },
+    {
+      "alert": 2,
+      "service": "auth-service",
+      "expected_family": "certificate",
+      "memory": false,
+      "correct": false,
+      "duration_ms": 0
+    },
+    {
+      "alert": 3,
+      "service": "checkout-worker",
+      "expected_family": "deployment",
+      "memory": false,
+      "correct": false,
+      "duration_ms": 0
+    },
+    {
+      "alert": 4,
+      "service": "api-gateway",
+      "expected_family": "queue",
+      "memory": false,
+      "correct": false,
+      "duration_ms": 0
+    },
+    {
+      "alert": 5,
+      "service": "notifications",
+      "expected_family": "pool",
+      "memory": false,
+      "correct": false,
+      "duration_ms": 0
+    },
+    {
+      "alert": 6,
+      "service": "payments-api",
+      "expected_family": "certificate",
+      "memory": false,
+      "correct": false,
+      "duration_ms": 0
+    },
+    {
+      "alert": 7,
+      "service": "auth-service",
+      "expected_family": "deployment",
+      "memory": false,
+      "correct": false,
+      "duration_ms": 0
+    },
+    {
+      "alert": 8,
+      "service": "checkout-worker",
+      "expected_family": "queue",
+      "memory": false,
+      "correct": false,
+      "duration_ms": 0
+    },
+    {
+      "alert": 9,
+      "service": "api-gateway",
+      "expected_family": "pool",
+      "memory": false,
+      "correct": false,
+      "duration_ms": 0
+    },
+    {
+      "alert": 10,
+      "service": "notifications",
+      "expected_family": "certificate",
+      "memory": false,
+      "correct": false,
+      "duration_ms": 0
+    },
+    {
+      "alert": 1,
+      "service": "payments-api",
+      "expected_family": "pool",
+      "memory": true,
+      "correct": true,
+      "duration_ms": 1
+    },
+    {
+      "alert": 2,
+      "service": "auth-service",
+      "expected_family": "certificate",
+      "memory": true,
+      "correct": true,
+      "duration_ms": 1
+    },
+    {
+      "alert": 3,
+      "service": "checkout-worker",
+      "expected_family": "deployment",
+      "memory": true,
+      "correct": true,
+      "duration_ms": 1
+    },
+    {
+      "alert": 4,
+      "service": "api-gateway",
+      "expected_family": "queue",
+      "memory": true,
+      "correct": true,
+      "duration_ms": 1
+    },
+    {
+      "alert": 5,
+      "service": "notifications",
+      "expected_family": "pool",
+      "memory": true,
+      "correct": true,
+      "duration_ms": 1
+    },
+    {
+      "alert": 6,
+      "service": "payments-api",
+      "expected_family": "certificate",
+      "memory": true,
+      "correct": true,
+      "duration_ms": 1
+    },
+    {
+      "alert": 7,
+      "service": "auth-service",
+      "expected_family": "deployment",
+      "memory": true,
+      "correct": true,
+      "duration_ms": 0
+    },
+    {
+      "alert": 8,
+      "service": "checkout-worker",
+      "expected_family": "queue",
+      "memory": true,
+      "correct": true,
+      "duration_ms": 0
+    },
+    {
+      "alert": 9,
+      "service": "api-gateway",
+      "expected_family": "pool",
+      "memory": true,
+      "correct": true,
+      "duration_ms": 0
+    },
+    {
+      "alert": 10,
+      "service": "notifications",
+      "expected_family": "certificate",
+      "memory": true,
+      "correct": true,
+      "duration_ms": 0
+    }
+  ]
+}

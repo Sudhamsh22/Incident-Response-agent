@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: retrace-api
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    disk:
+      name: incident-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.2
+      - key: RETRACE_DB_PATH
+        value: /var/data/retrace.db
+      - key: HINDSIGHT_API_URL
+        sync: false
+      - key: HINDSIGHT_API_KEY
+        sync: false
+      - key: HINDSIGHT_BANK_ID
+        value: retrace-demo-team
+      - key: GROQ_API_KEY
+        sync: false

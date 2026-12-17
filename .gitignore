@@ -1,0 +1,59 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.envrc
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+.vercel/
+
+# Node, Next.js and TypeScript
+node_modules/
+.npm-cache/
+.next/
+.next-e2e/
+out/
+dist/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.ruff_cache/
+
+# Local incidents, SQLite journals and backups
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+backend/backups/
+
+# Tests and runtime output
+.pytest_cache/
+pytest-cache-files-*/
+.test-data/
+.coverage
+.coverage.*
+coverage/
+htmlcov/
+playwright-report/
+test-results/
+*.log
+logs/
+
+# Local editor and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
